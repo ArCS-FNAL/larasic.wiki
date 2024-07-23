@@ -11,7 +11,7 @@ In addition, complete the following trainings to access the Test Beam:
 
 - `FTBF Hazard Awareness Training`: https://www-esh.fnal.gov/pls/default/schedule.show_course_details?cid=6138
 - `Radworker`:
-- `Controlled Access`:
+- `Controlled Access`: https://www-esh.fnal.gov/pls/cert/schedule.show_course_details?cid=685&fid=30269N
 
 In addition, complete this training to gain access to the Edwards building:
 - `Edwards Center (IERC) Lab Work Area Hazard Awareness`: https://www-esh.fnal.gov/pls/cert/schedule.show_course_details?cid=13879
