@@ -16,6 +16,10 @@ In addition, complete the following trainings to access the Test Beam:
 In addition, complete this training to gain access to the Edwards building:
 - `Edwards Center (IERC) Lab Work Area Hazard Awareness`: https://www-esh.fnal.gov/pls/cert/schedule.show_course_details?cid=13879
 
+## Slack and GitHub ArCS-FNAL Organization
+Ask Marco to be added.
+
+
 ## Computer at the Edwards Warm Lab
 - Computer user: ArCS
 - Computer password: ***
