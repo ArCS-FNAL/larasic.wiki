@@ -22,6 +22,17 @@ To inject such pulses, two things are needed:
 - A square signal must be injected into the WRD which activates the generation of the test pulses which are then sent to the CMB.
 Both these items are taken care of by the Python script (see more info below).
 
+The current board configuration, for testing, is as follows:
+- One CMB (the one to be tested), is inside a Faraday Box.
+- One WRD card is in the WRD crate.
+- All of the D2S cards are in the D2S crate.
+
+First, we want to keep a WRD and a D2S fixed, and test all the CMBs.
+Then, we want to keep a CMB and a D2S fixed, and test all the WRDs.
+Then, we want to keep a CMB and a WRD fixed, and test all the D2Ss.
+
+The cables coming out of the D2S usually go in the CAEN digitizer. In this case, they go into a test board, which simply re-proposes the signal to male pins, which are more easily accessible.
+
 ### Python Script
 - Log in to the computer using account `ArCS`.
 - Open a terminal and go to ``.
@@ -33,6 +44,8 @@ python test_asics.py -c 0 -p
 The current firmware in the Teensy has been modified to test one CMB at a time. This means that the argument of `-c` should be between 0 and 47, which allows testing all 48 channels of a single CMB.
 
 ### Looking at the Signals
+- Turn on the two power supplies.
+- Start the `test_asics.py` script. 
 - Turn on the oscilloscope.
 - On the computer, open the `WaveForms` software. Documentation of this software is available [here](https://digilent.com/reference/software/waveforms/waveforms-3/start).
 - A `Device Manager` window appears, and the `ADP3450` connected to the compure should be selected. Click `Select`.
@@ -42,6 +55,8 @@ The current firmware in the Teensy has been modified to test one CMB at a time. 
 - On the top bar, select the Trigger Source to be the channel connected to the oscilloscope.
 - Click `Run` to start reading signals.
 
-An example of signals is on  
+An example of signals is on [docdb 5364](https://lartpc-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=5364)
+
+**Make sure to turn off the power supplies before leaving!**
 
 
