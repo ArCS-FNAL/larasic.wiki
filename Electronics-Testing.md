@@ -1,0 +1,35 @@
+This page documents the current steps to test the LArIAT electronics at the Edwards Warm lab.
+
+## Overview
+The LArIAT electronics is well described on [docdb 1953](https://lartpc-docdb.fnal.gov/cgi-bin/sso/RetrieveFile?docid=1953&filename=LArIAT-FE-documentation-v1-figs.pdf&version=1). 
+
+There are three types of boards that need to be tested:
+- Cold MotherBoard (CMB): reads signals from the wire planes. Each board can read 48 wires. This board contains 3 ASICs (16 channels each) to amplify the signals. This is the only board immersed in LAr.
+- Warm Receiver and Driver (WRD): receives the signals from the CMB, and converts them to differential signals. 
+- Differential To Single-ended (D2S): receives the differential signals from the WRD and converts them to single-ended.
+
+The output signals of the D2S would go into the digitizer, but in our case, they go to a small oscilloscope connected to the computer. The oscilloscope being used is an [Analog Discovery Pro 3450](https://digilent.com/reference/test-and-measurement/analog-discovery-pro-3x50/start).
+
+There are two +-5V power supplies, one for the crate that hosts the WRDs, and one for the crate that hosts the D2Ss.
+
+Additionally, there is a [Teensy 2.0 Microcontroller](https://www.pjrc.com/teensy/) microcontroller inside a small metal box, which is connected to the computer via a USB cable, and to the WRD crate (and eventually each WRD card) via a DB-25 cable.
+
+## Testing
+For testing the electronics, since we cannot read out the wire signals, we inject pulses into the ASICs. The WRD card also allows for the generation and injection of such pulses into the ASICs in the CMB.
+
+To inject such pulses, two things are needed:
+- The ASICs must be set to `test mode`. 
+- A square signal must be injected into the WRD which activates the generation of the test pulses which are then sent to the CMB.
+Both these items are taken care of by the Python script (see more info below).
+
+### Python Script
+- Log in to the computer using account `ArCS`.
+- Open a terminal and go to ``.
+- Run Python script `test_asics.py`:
+```
+python test_asics.py -c 0 -p
+```
+`-c` specifies which channel is being tested (only one channel at a time can be tested), and `-p` start the generation of the square signal.
+The current firmware in the Teensy has been modified to test one CMB at a time. This means that the argument of `-c` should be between 0 and 47, which allows testing all 48 channels of a single CMB.
+
+
