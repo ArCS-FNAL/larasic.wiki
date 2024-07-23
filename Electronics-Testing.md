@@ -32,4 +32,16 @@ python test_asics.py -c 0 -p
 `-c` specifies which channel is being tested (only one channel at a time can be tested), and `-p` start the generation of the square signal.
 The current firmware in the Teensy has been modified to test one CMB at a time. This means that the argument of `-c` should be between 0 and 47, which allows testing all 48 channels of a single CMB.
 
+### Looking at the Signals
+- Turn on the oscilloscope.
+- On the computer, open the `WaveForms` software. Documentation of this software is available [here](https://digilent.com/reference/software/waveforms/waveforms-3/start).
+- A `Device Manager` window appears, and the `ADP3450` connected to the compure should be selected. Click `Select`.
+- On the left-hand menu, select `Scope`.
+- On the right-hand side, only select the channel connected to the oscilloscope.
+- Adjust the range (we expect signals of about 250 mV).
+- On the top bar, select the Trigger Source to be the channel connected to the oscilloscope.
+- Click `Run` to start reading signals.
+
+An example of signals is on  
+
 
