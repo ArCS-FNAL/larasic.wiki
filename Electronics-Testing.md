@@ -55,8 +55,20 @@ The current firmware in the Teensy has been modified to test one CMB at a time. 
 - On the top bar, select the Trigger Source to be the channel connected to the oscilloscope.
 - Click `Run` to start reading signals.
 
-An example of signals is on [docdb 5364](https://lartpc-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=5364)
+An example of signals is on [docdb 5364](https://lartpc-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=5364).
 
 **Make sure to turn off the power supplies before leaving!**
+
+### Save the Signals
+Signals can be saved from the WaveForm software by going to `Export` on the top menu, make sure you are on the `Data` tab, and then click `Save`.
+
+We usually save files with name `...` in `...`.
+
+### Plot the Saved Signals
+
+Use a USB key to tranfer the signals to your computer (or send yourself an email with the files attached).
+On your computer, you can then more easily open the files and plot their content.
+A Jupyter notebook is available in this repository: ...
+
 
 
