@@ -35,7 +35,7 @@ The cables coming out of the D2S usually go in the CAEN digitizer. In this case,
 
 ### Python Script
 - Log in to the computer using account `ArCS`.
-- Open a terminal and go to ``.
+- Open a terminal and go to `/home/arcs/larasic/`.
 - Run Python script `test_asics.py`:
 ```
 python test_asics.py -c 0 -p
@@ -48,7 +48,7 @@ The current firmware in the Teensy has been modified to test one CMB at a time. 
 - Start the `test_asics.py` script. 
 - Turn on the oscilloscope.
 - On the computer, open the `WaveForms` software. Documentation of this software is available [here](https://digilent.com/reference/software/waveforms/waveforms-3/start).
-- A `Device Manager` window appears, and the `ADP3450` connected to the compure should be selected. Click `Select`.
+- If a `Device Manager` window appears, the `ADP3450` connected to the computer should be selected. Click `Select`.
 - On the left-hand menu, select `Scope`.
 - On the right-hand side, only select the channel connected to the oscilloscope.
 - Adjust the range (we expect signals of about 250 mV).
@@ -62,7 +62,7 @@ An example of signals is on [docdb 5364](https://lartpc-docdb.fnal.gov/cgi-bin/s
 ### Save the Signals
 Signals can be saved from the WaveForm software by going to `Export` on the top menu, make sure you are on the `Data` tab, and then click `Save`.
 
-We usually save files with name `...` in `...`.
+Right now, we are keeping the WRD 01 and D2S 01 boards fixed, and we are testing the CMB board. For this reason, we save files with name `cmbXX_chYY.csv` in `/home/arcs/Documents/electronics_test/wrd01_d2s01/`. Where `XX` is the CMB board number, and YY is the channel being tested.
 
 ### Plot the Saved Signals
 
