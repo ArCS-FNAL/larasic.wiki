@@ -5,7 +5,7 @@ Request access to the LArTPC docdb:
 * Select "ArCS" and "lartpc", then "Apply for access".
 
 ## Training
-Complete all of your ITNA training courses.
+Complete all of your ITNA training courses. Go to the [https://www-esh.fnal.gov/pls/default/itp.html](TRAIN) webpage and log in. Make sure all the trainings listed on that page are completed.
 
 In addition, complete the following trainings to access the Test Beam:
 
