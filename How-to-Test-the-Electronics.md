@@ -4,15 +4,15 @@ This page documents the current steps to test the LArIAT electronics at the Edwa
 The LArIAT electronics is well described on [docdb 1953](https://lartpc-docdb.fnal.gov/cgi-bin/sso/RetrieveFile?docid=1953&filename=LArIAT-FE-documentation-v1-figs.pdf&version=1). 
 
 There are three types of boards that need to be tested:
-- Cold MotherBoard (CMB): reads signals from the wire planes. Each board can read 48 wires. This board contains 3 ASICs (16 channels each) to amplify the signals. This is the only board immersed in LAr.
-- Warm Receiver and Driver (WRD): receives the signals from the CMB, and converts them to differential signals. 
-- Differential To Single-ended (D2S): receives the differential signals from the WRD and converts them to single-ended.
+- Cold MotherBoard (**CMB**): reads signals from the wire planes. Each board can read 48 wires. This board contains 3 ASICs (16 channels each) to amplify the signals. This is the only board immersed in LAr.
+- Warm Receiver and Driver (**WRD**): receives the signals from the CMB, and converts them to differential signals. 
+- Differential To Single-ended (**D2S**): receives the differential signals from the WRD and converts them to single-ended.
 
 The output signals of the D2S would go into the digitizer, but in our case, they go to a small oscilloscope connected to the computer. The oscilloscope being used is an [Analog Discovery Pro 3450](https://digilent.com/reference/test-and-measurement/analog-discovery-pro-3x50/start).
 
 There are two +-5V power supplies, one for the crate that hosts the WRDs, and one for the crate that hosts the D2Ss.
 
-Additionally, there is a [Teensy 2.0 Microcontroller](https://www.pjrc.com/teensy/) microcontroller inside a small metal box, which is connected to the computer via a USB cable, and to the WRD crate (and eventually each WRD card) via a DB-25 cable.
+Additionally, there is a [Teensy 2.0 Microcontroller](https://www.pjrc.com/teensy/) inside a small metal box, which is connected to the computer via a USB cable, and to the WRD crate (and eventually each WRD card) via a DB-25 cable.
 
 ## Testing
 For testing the electronics, since we cannot read out the wire signals, we inject pulses into the ASICs. The WRD card also allows for the generation and injection of such pulses into the ASICs in the CMB.
@@ -40,15 +40,17 @@ The cables coming out of the D2S usually go in the CAEN digitizer. In this case,
 ```
 python test_asics.py -c 0 -p
 ```
-`-c` specifies which channel is being tested (only one channel at a time can be tested), and `-p` start the generation of the square signal.
+`-c` specifies which channel is being tested (only one channel at a time can be tested), and `-p` starts the generation of the square signal.
+
 The current firmware in the Teensy has been modified to test one CMB at a time. This means that the argument of `-c` should be between 0 and 47, which allows testing all 48 channels of a single CMB.
 
 ### Looking at the Signals
+
 - Turn on the two power supplies.
-- Start the `test_asics.py` script. 
 - Turn on the oscilloscope.
+- Start the `test_asics.py` script as indicated above.
 - On the computer, open the `WaveForms` software. Documentation of this software is available [here](https://digilent.com/reference/software/waveforms/waveforms-3/start).
-- If a `Device Manager` window appears, the `ADP3450` connected to the computer should be selected. Click `Select`.
+- If a `Device Manager` window appears, select the `ADP3450` connected to the computer. Click `Select`.
 - On the left-hand menu, select `Scope`.
 - On the right-hand side, only select the channel connected to the oscilloscope.
 - Adjust the range (we expect signals of about 250 mV).
@@ -57,17 +59,18 @@ The current firmware in the Teensy has been modified to test one CMB at a time. 
 
 An example of signals is on [docdb 5364](https://lartpc-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=5364).
 
-**Make sure to turn off the power supplies before leaving!**
+**Once done, make sure to turn off the power supplies before leaving!**
 
 ### Save the Signals
-Signals can be saved from the WaveForm software by going to `Export` on the top menu, make sure you are on the `Data` tab, and then click `Save`.
+Signals can be saved from the WaveForm software by going to `Export` on the top menu, making sure you are on the `Data` tab, and then clicking `Save`.
 
 Right now, we are keeping the WRD 01 and D2S 01 boards fixed, and we are testing the CMB board. For this reason, we save files with name `cmbXX_chYY.csv` in `/home/arcs/Documents/electronics_test/wrd01_d2s01/`. Where `XX` is the CMB board number, and YY is the channel being tested.
 
 ### Plot the Saved Signals
 
-Use a USB key to tranfer the signals to your computer (or send yourself an email with the files attached, or upload them to Google Drive).
+Use a USB key to transfer the signals to your computer (or send yourself an email with the files attached, or upload them to Google Drive).
 On your computer, you can then more easily open the files and plot their content.
+
 A Jupyter notebook is available in this repository, in the [https://github.com/ArCS-FNAL/larasic/tree/main/Analysis](Analysis) folder.
 
 
