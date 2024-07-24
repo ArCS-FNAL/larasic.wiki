@@ -66,9 +66,9 @@ Right now, we are keeping the WRD 01 and D2S 01 boards fixed, and we are testing
 
 ### Plot the Saved Signals
 
-Use a USB key to tranfer the signals to your computer (or send yourself an email with the files attached).
+Use a USB key to tranfer the signals to your computer (or send yourself an email with the files attached, or upload them to Google Drive).
 On your computer, you can then more easily open the files and plot their content.
-A Jupyter notebook is available in this repository: ...
+A Jupyter notebook is available in this repository, in the [https://github.com/ArCS-FNAL/larasic/tree/main/Analysis](Analysis) folder.
 
 
 
