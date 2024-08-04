@@ -38,11 +38,13 @@ The cables coming out of the D2S usually go in the CAEN digitizer. In this case,
 - Open a terminal and go to `/home/arcs/larasic/`.
 - Run Python script `test_asics.py`:
 ```
-python test_asics.py -c 0 -p
+python test_asics.py -c 0 -p True
 ```
 `-c` specifies which channel is being tested (only one channel at a time can be tested), and `-p` starts the generation of the square signal.
 
 The current firmware in the Teensy has been modified to test one CMB at a time. This means that the argument of `-c` should be between 0 and 47, which allows testing all 48 channels of a single CMB.
+
+Note that the scripts times out after 4 minutes. 
 
 ### Looking at the Signals
 
