@@ -27,4 +27,9 @@ Ask Marco to be added.
 ## LArIAT Machine
 Only needed for beamline simulation.
 
-To request a LArIAT computing account, go to [Update my Affiliation/Experiment/Collaboration membership Request](https://fermi.servicenowservices.com/com.glideapp.servicecatalog_cat_item_view.do?v=1&sysparm_id=9a35be8d1b42a550746aa82fe54bcb6f&sysparm_link_parent=a5a8218af15014008638c2db58a72314&sysparm_catalog=e0d08b13c3330100c8b837659bba8fb4&sysparm_catalog_view=catalog_default&sysparm_view=catalog_default)
+To request a LArIAT computing account:
+- Go to [Update my Affiliation/Experiment/Collaboration membership Request](https://fermi.servicenowservices.com/com.glideapp.servicecatalog_cat_item_view.do?v=1&sysparm_id=9a35be8d1b42a550746aa82fe54bcb6f&sysparm_link_parent=a5a8218af15014008638c2db58a72314&sysparm_catalog=e0d08b13c3330100c8b837659bba8fb4&sysparm_catalog_view=catalog_default&sysparm_view=catalog_default)
+- Under "Additional Affiliations" click Add and select `LARIAT / LIQUID ARGON`.
+- Click "Submit".
+
+I may take a few days to have the request approved.
