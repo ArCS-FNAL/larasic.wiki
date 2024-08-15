@@ -1,6 +1,16 @@
 # Under Construction
 
-## Develop the Beamline and Test the Simulation
+## Develop and Test the Simulation
+
+On your local computer, follow the instructions on the [G4beamline website](https://www.muonsinc.com/Website1/G4beamline) to download and install G4beamline on your computer. On macOS Sonoma, the 3.08 build works.
+
+Clone the beamline repository:
+```
+git clone https://github.com/ArCS-FNAL/beamline.git
+```
+
+Open G4beamline and select the input file to be `beamline/Simulation/inputs/arcs_beamline_config08.in`. Click "Run".
+
 
 
 ## Run the Simulation
