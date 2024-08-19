@@ -52,16 +52,19 @@ Submit only a couple of jobs with 100 events each to test that the jobs can fini
 To check the status of your jobs, go to [https://fifemon.fnal.gov](https://fifemon.fnal.gov), then `User Batch Details`, then select your username from the top-left dropdown menu.
 
 
-### Output files
-The simulation produces the following output files:
+## How to Analyze the Simulation Output
+
+The simulation produces the following output files (one per job submitted to the gird):
 - `sim_arcs_beamline_*.root`: Output of G4Beamline
 - `sim_arcs_beamline_simple_*.root`: Output of G4Beamline containing only some of the detectors to reduce file size. See [`make_g4bl_simple_trees.py`](https://github.com/ArCS-FNAL/beamline/blob/main/Simulation/make_g4bl_simple_trees.py#L23)
 - `MergedAtStartLinesim_arcs_beamline_*.root`: 
 - `MergedAtStartLinesim_arcs_beamline_skimmed_*.root`: 
 
-## How to Analyze the Simulation Output
+Currently, we are using the `simple`. Merge all the `simple` files using `hadd`:
 
-Output files:
-- 
+```
+```
+
+You can copy the merged `simple` file to your local machine and analyze it using the `G4BLSimple` notebook in the Analysis folder of the beamline repo.
 
 
