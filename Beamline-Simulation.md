@@ -49,8 +49,15 @@ source setup.sh
 To submit grid jobs, use the `Jobsubmit.sh` script. Make sure to update the username on line 1 and 2.
 Submit only a couple of jobs with 100 events each to test that the jobs can finish properly, before submitting a full production. For a full production, we run 10000 jobs with 30000 events each. 
 
-To check the status of your jobs, go to [https://fifemon.fnal.gov](https://fifemon.fnal.gov), then `User Batch Details`, then select your username from the top-left dropdown menu,
+To check the status of your jobs, go to [https://fifemon.fnal.gov](https://fifemon.fnal.gov), then `User Batch Details`, then select your username from the top-left dropdown menu.
 
+
+### Output files
+The simulation produces the following output files:
+- `sim_arcs_beamline_*.root`: Output of G4Beamline
+- `sim_arcs_beamline_simple_*.root`: Output of G4Beamline containing only some of the detectors to reduce file size. See [`make_g4bl_simple_trees.py`](https://github.com/ArCS-FNAL/beamline/blob/main/Simulation/make_g4bl_simple_trees.py#L23)
+- `MergedAtStartLinesim_arcs_beamline_*.root`: 
+- `MergedAtStartLinesim_arcs_beamline_skimmed_*.root`: 
 
 ## How to Analyze the Simulation Output
 
