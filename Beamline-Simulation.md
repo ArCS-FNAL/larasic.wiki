@@ -11,6 +11,11 @@ git clone https://github.com/ArCS-FNAL/beamline.git
 
 Open G4beamline and select the input file to be `beamline/Simulation/inputs/arcs_beamline_config08.in`. Click "Run".
 
+You should be able to see a visualization of the beamline.
+
+![image](https://github.com/user-attachments/assets/62d4623d-cf00-40c2-b0c7-44fbe8b1e92e)
+
+
 
 
 # Run the Simulation
@@ -54,7 +59,7 @@ To check the status of your jobs, go to [https://fifemon.fnal.gov](https://fifem
 
 # How to Analyze the Simulation Output
 
-The simulation produces the following output files (one per job submitted to the gird):
+The simulation produces the following output files (one per job submitted to the grid):
 - `sim_arcs_beamline_*.root`: Output of G4Beamline
 - `sim_arcs_beamline_simple_*.root`: Output of G4Beamline containing only some of the detectors to reduce file size. See [`make_g4bl_simple_trees.py`](https://github.com/ArCS-FNAL/beamline/blob/main/Simulation/make_g4bl_simple_trees.py#L23)
 - `MergedAtStartLinesim_arcs_beamline_*.root`: 
