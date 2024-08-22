@@ -56,8 +56,7 @@ Submit only a couple of jobs with 100 events each to test that the jobs can fini
 
 To check the status of your jobs, go to [https://fifemon.fnal.gov](https://fifemon.fnal.gov), then `User Batch Details`, then select your username from the top-left dropdown menu.
 
-
-# How to Analyze the Simulation Output
+## Simulation Output
 
 The simulation produces the following output files (one per job submitted to the grid):
 - `sim_arcs_beamline_*.root`: Output of G4Beamline
@@ -65,11 +64,17 @@ The simulation produces the following output files (one per job submitted to the
 - `MergedAtStartLinesim_arcs_beamline_*.root`: 
 - `MergedAtStartLinesim_arcs_beamline_skimmed_*.root`: 
 
-Currently, we are using the `simple`. Merge all the `simple` files using `hadd`:
+Currently, we are using the `simple`. Merge all the `simple` files using `hadd` (needs a more recent version of ROOT). For example:
 
 ```
+cd /pnfs/lariat/persistent/users/$USER/simulation_output.../
+setup root v6_28_12 -q e20:p3915:prof
+hadd merged_sim_arcs_beamline_simple_????of30k_config????.root files/sim_arcs_beamline_simple*.root
 ```
 
-You can copy the merged `simple` file to your local machine and analyze it using the `G4BLSimple` notebook in the Analysis folder of the beamline repo.
+
+# How to Analyze the Simulation Output
+
+You can copy the merged `simple` file to your local machine and analyze it using the `G4BLSimple` notebook in the Analysis folder of the beamline repo. Otherwise, you can keep the file on the lariat machine, run the notebook on the lariat machine as well, and ssh-tunnel it to your machine.
 
 
