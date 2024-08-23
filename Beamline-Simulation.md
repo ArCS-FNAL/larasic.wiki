@@ -1,3 +1,5 @@
+The beamline simulation uses G4Beamline [G4beamline website](https://www.muonsinc.com/Website1/G4beamline) and is based on the [LArIAT beamline](https://cdcvs.fnal.gov/redmine/projects/lardbt/repository/revisions/master/show/BeamlineSim/jobdir_SurveyedGeom) implementation. 
+
 # Develop and Test the Simulation
 
 On your local computer, follow the instructions on the [G4beamline website](https://www.muonsinc.com/Website1/G4beamline) to download and install G4beamline on your computer. On macOS Sonoma, the 3.08 build works.
