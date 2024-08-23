@@ -77,6 +77,37 @@ hadd merged_sim_arcs_beamline_simple_????of30k_config????.root files/sim_arcs_be
 
 # How to Analyze the Simulation Output
 
+Analysis notebooks are in the `Analysis/` directory of this repo. There are two ways to run them:
+1. If looking at `simple` files, they are small enough to be copied to your local machine, and you can then run the notebook from there in the way you prefer (jupyter-lab, VSCode, ...)
+2. If looking at `skimmed` files, they are usually too large to be copied. You can run the notebook on the lariat machine and then SSH-tunnel it to your machine.
+
 You can copy the merged `simple` file to your local machine and analyze it using the `G4BLSimple` notebook in the Analysis folder of the beamline repo. Otherwise, you can keep the file on the lariat machine, run the notebook on the lariat machine as well, and ssh-tunnel it to your machine.
+
+## How to run Jupyter-lab via SSH
+
+On your machine: 
+```
+# ssh to lariat machine forwarding port 8080
+ssh -L 8080:localhost:8080 mdeltutt@lariatgpvm01.fnal.gov
+
+# go to the Analysis folder
+cd /exp/lariat/app/.../Analysis/
+
+# start the container
+sh /exp/lariat/data/users/wforeman/SL7/start_SL7dev_jsl.sh
+
+# set up a new python virtual environment (do this the first time only)
+source create_environment.py
+
+# start the environment
+source setup_ana.sh
+
+# Run jupiter without browser
+jupyter-lab --no-browser --port=8080
+```
+
+This will print a link on the terminal (something like http://localhost: 8080/?token=8d186032bbbe095b294789e863b065a546fcc15b68683c99). Go to this link on your web browser.
+
+
 
 
