@@ -61,10 +61,12 @@ To check the status of your jobs, go to [https://fifemon.fnal.gov](https://fifem
 The simulation produces the following output files (one per job submitted to the grid):
 - `sim_arcs_beamline_*.root`: Output of G4Beamline
 - `sim_arcs_beamline_simple_*.root`: Output of G4Beamline containing only some of the detectors to reduce file size. See [`make_g4bl_simple_trees.py`](https://github.com/ArCS-FNAL/beamline/blob/main/Simulation/make_g4bl_simple_trees.py#L23)
-- `MergedAtStartLinesim_arcs_beamline_*.root`: 
-- `MergedAtStartLinesim_arcs_beamline_skimmed_*.root`: 
+- `MergedAtStartLinesim_arcs_beamline_*.root`: The main G4Beamline output is run through the [MergeTrees.py](https://github.com/ArCS-FNAL/beamline/blob/main/Simulation/MergeTrees.py) script which only keeps particles that cross the StartLine detector, and merges all detectors in a single TTree. This is what LArIAT used.
+- `MergedAtStartLinesim_arcs_beamline_skimmed_*.root`: Since the previous file is incredibly large, script [make_skimmed_trees.py](https://github.com/ArCS-FNAL/beamline/blob/main/Simulation/make_skimmed_trees.py) it's run over it to split it again in different TTrees based on the detector name. The result is a file with one TTree per detector, each TTree only contains particles that also cross StartLine.
 
-Currently, we are using the `simple`. Merge all the `simple` files using `hadd` (needs a more recent version of ROOT). For example:
+Currently, we are using the `simple` files to look at all particles that arrive at the JGG, and the `skimmed` files to look at the distributions at LArIAT.
+
+Merge all the `simple` files using `hadd` (needs a more recent version of ROOT). For example:
 
 ```
 cd /pnfs/lariat/persistent/users/$USER/simulation_output.../
