@@ -1,5 +1,3 @@
-# Under Construction
-
 # Develop and Test the Simulation
 
 On your local computer, follow the instructions on the [G4beamline website](https://www.muonsinc.com/Website1/G4beamline) to download and install G4beamline on your computer. On macOS Sonoma, the 3.08 build works.
