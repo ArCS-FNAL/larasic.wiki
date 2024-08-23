@@ -81,7 +81,6 @@ Analysis notebooks are in the `Analysis/` directory of this repo. There are two 
 1. If looking at `simple` files, they are small enough to be copied to your local machine, and you can then run the notebook from there in the way you prefer (jupyter-lab, VSCode, ...).
 2. If looking at `skimmed` files, they are usually too large to be copied. You can run the notebook on the lariat machine and then SSH-tunnel it to your machine (see instructions below).
 
-You can copy the merged `simple` file to your local machine and analyze it using the `G4BLSimple` notebook in the Analysis folder of the beamline repo. Otherwise, you can keep the file on the lariat machine, run the notebook on the lariat machine as well, and ssh-tunnel it to your machine.
 
 ## How to run Jupyter-lab via SSH
 
