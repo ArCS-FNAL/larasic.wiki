@@ -51,7 +51,7 @@ source setup.sh
 
 ## Submit jobs to the grid
 
-To submit grid jobs, use the `Jobsubmit.sh` script. *Make sure to update the username on the path in lines 1 and 2*. The file should be located in `l/$USER/beamline/Simulation/`.
+To submit grid jobs, use the `Jobsubmit.sh` script. **Make sure to update the username on the path in lines 1 and 2**. The file should be located in `l/$USER/beamline/Simulation/`.
 Submit only a couple of jobs with 100 events each to test that the jobs can finish properly, before submitting a full production. For a full production, we run 10000 jobs with 30000 events each. 
 
 To check the status of your jobs, go to [https://fifemon.fnal.gov](https://fifemon.fnal.gov), then `User Batch Details`, then select your username from the top-left dropdown menu.
