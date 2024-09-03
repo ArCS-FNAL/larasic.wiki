@@ -71,10 +71,13 @@ Merge all the `simple` files using `hadd` (needs a more recent version of ROOT).
 ```
 # Always start the SL7 container
 sh /exp/lariat/data/users/wforeman/SL7/start_SL7dev_jsl.sh
+
 # Set up larsoft products
 source /cvmfs/larsoft.opensciencegrid.org/setup_larsoft.sh
+
 # Setup a newer version of ROOT
 setup root v6_28_12 -q e20:p3915:prof
+
 # Merge the files
 cd /pnfs/lariat/persistent/users/$USER/simulation_output.../
 hadd merged_sim_arcs_beamline_simple_????of30k_config????.root files/sim_arcs_beamline_simple*.root
