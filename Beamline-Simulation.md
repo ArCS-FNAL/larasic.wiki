@@ -98,14 +98,14 @@ Analysis notebooks are in the `Analysis/` directory of this repo. There are two 
 
 On your machine: 
 ```
-# ssh to lariat machine forwarding port 8080
-ssh -L 8080:localhost:8080 mdeltutt@lariatgpvm01.fnal.gov
-
-# go to the Analysis folder
-cd /exp/lariat/app/.../Analysis/
+# ssh to lariat machine forwarding port 8080, from your computer, run
+ssh -L 8080:localhost:8080 USER@lariatgpvm01.fnal.gov
 
 # start the container
 sh /exp/lariat/data/users/wforeman/SL7/start_SL7dev_jsl.sh
+
+# go to the Analysis folder
+cd /exp/lariat/app/.../Analysis/
 
 # set up a new python virtual environment (do this the first time only)
 source create_environment.py
