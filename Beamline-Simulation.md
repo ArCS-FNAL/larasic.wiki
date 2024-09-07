@@ -107,17 +107,20 @@ sh /exp/lariat/data/users/wforeman/SL7/start_SL7dev_jsl.sh
 # go to the Analysis folder
 cd /exp/lariat/app/.../Analysis/
 
-# set up a new python virtual environment (do this the first time only)
+# set up a new python virtual environment
+# -> do this the first-time only <-
 source create_environment.py
 
 # start the environment
 source setup_ana.sh
 
-# Run jupiter without browser
+# Run jupyter without browser
 jupyter-lab --no-browser --port=8080
 ```
 
-This will print a link on the terminal (something like http://localhost: 8080/?token=8d186032bbbe095b294789e863b065a546fcc15b68683c99). Go to this link on your web browser.
+This will print a link on the terminal (something like http://localhost:8080/?token=8d186032bbbe095b294789e863b065a546fcc15b68683c99).
+
+You can go to this link on your web browser.
 
 
 
