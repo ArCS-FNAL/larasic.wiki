@@ -15,6 +15,10 @@ In addition, complete the following trainings to access the Test Beam:
 - `Radworker`: Not needed for now.
 - `Controlled Access`: Not needed for now.
 
+In addition, complete the following trainings to access the NLTF (PAB) facility:
+- `PAB Hazard Awareness Training`
+- `Cryogenic Safety (General)`
+
 
 ## Slack and GitHub ArCS-FNAL Organization
 Ask Marco to be added.
