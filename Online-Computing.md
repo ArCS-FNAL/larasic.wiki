@@ -13,6 +13,9 @@ Some changes to the LArIAT electronics are needed to feed the cold cables throug
 
 ## Servers
 
+
+
 ## DAQ
 
+The documentation on the LArIAT DAQ is on the [LArIAT Wiki](https://cdcvs.fnal.gov/redmine/projects/lariat-online/wiki).
 
