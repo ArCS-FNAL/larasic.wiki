@@ -10,10 +10,23 @@ Some changes to the LArIAT electronics are needed to feed the cold cables throug
 
 ## Power Supplies
 
+- `Cathode HV`: Glassman LX125N16, location: control room, nominal: 23.5 kV
+- `Wire bias`: to be identified, location: control room, nominal: shield = -298 V, induction = 18.5 V, collection = 338 V 
+- `WRD` crate: 5V linear power supply from D0, location: rack in the enclosure, close to cryostat
+- `D2S` crate: 5V linear power supply from D0, location: rack in the enclosure
 
 ## Servers
 
+To be verified...
+```
+lariat-gateway01 is up
+lariat-gateway02 is down
 
+lariat-daq01 - up
+lariat-daq02 - not in system
+lariat-daq03 - not in system
+lariat-daq04 - down
+```
 
 ## DAQ
 
