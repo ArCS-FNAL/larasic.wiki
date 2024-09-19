@@ -118,7 +118,7 @@ source setup_ana.sh
 jupyter-lab --no-browser --port=8080
 ```
 
-This will print a link on the terminal (something like http://localhost:8080/?token=8d186032bbbe095b294789e863b065a546fcc15b68683c99).
+This will print a link on the terminal (something like http://localhost:8080/?token=8d186032bbbe095b294789e863b065a546fcc15b68683c99). The correct address is suggested by the terminal anyway.
 
 You can go to this link on your web browser.
 
