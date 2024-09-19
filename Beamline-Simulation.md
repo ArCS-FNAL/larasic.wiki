@@ -98,7 +98,7 @@ Analysis notebooks are in the `Analysis/` directory of this repo. There are two 
 
 On your machine: 
 ```
-# ssh to lariat machine forwarding port 8080, from your computer, run
+# ssh to lariat machine forwarding port 8080, from **your computer's terminal**, run
 ssh -L 8080:localhost:8080 USER@lariatgpvm01.fnal.gov
 
 # start the container
@@ -122,6 +122,9 @@ This will print a link on the terminal (something like http://localhost:8080/?to
 
 You can go to this link on your web browser.
 
+### Common problem:
+1. Be careful that the port you use in the last step is the same one of the first.
+2. Sometimes, maybe because somebody is using your same port or because your last connection was not properly closed, the port results in being busy. The software, in this case **automatically switches to another port**, during the last step. In this case is suggested to type the exit command, until you get back to your computer's terminal, change the port there to the one that was switched to automatically, and hence, in the last step, put the new port. 
 
 
 
