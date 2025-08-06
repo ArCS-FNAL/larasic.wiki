@@ -15,7 +15,7 @@ In addition, complete the following trainings to access the Test Beam:
 - `Radworker`: Not needed for now.
 - `Controlled Access`: Not needed for now.
 
-In addition, complete the following trainings to access the NLTF (PAB) facility:
+If needed, complete the following trainings to access the NLTF (PAB) facility:
 - `PAB Hazard Awareness Training`
 - `Cryogenic Safety (General)`
 
@@ -29,7 +29,7 @@ Ask Marco to be added.
 - Computer password: ***
 
 ## LArIAT Machine
-Only needed for beamline simulation.
+Only needed for beamline and LArSoft simulations.
 
 To request a LArIAT computing account:
 - Go to [Update my Affiliation/Experiment/Collaboration membership Request](https://fermi.servicenowservices.com/com.glideapp.servicecatalog_cat_item_view.do?v=1&sysparm_id=9a35be8d1b42a550746aa82fe54bcb6f&sysparm_link_parent=a5a8218af15014008638c2db58a72314&sysparm_catalog=e0d08b13c3330100c8b837659bba8fb4&sysparm_catalog_view=catalog_default&sysparm_view=catalog_default)
