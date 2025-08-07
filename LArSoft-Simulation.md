@@ -13,3 +13,11 @@ Run with
 ```bash
 lar -c mc_gen_prodsingle_200to1000MeV_eMinus.fcl -n 10
 ```
+
+## ArCS Detector Geometry
+
+To be implemented
+
+## Cosmogenic Simulation
+
+To be implemented 
