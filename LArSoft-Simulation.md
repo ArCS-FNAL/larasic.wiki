@@ -8,3 +8,8 @@ Make sure to checkout the `arcs` branch for ArCS development.
 FHiCL files are in https://github.com/ArCS-FNAL/lariatsoft/tree/arcs/JobConfigurations/prodsingle/arcs.
 
 `mc_gen_prodsingle_200to1000MeV_eMinus.fcl`: Produces single electrons with energy between 200 and 1000 MeV, starting at 5 cm from the start of TPC. 
+
+Run with 
+```bash
+lar -c mc_gen_prodsingle_200to1000MeV_eMinus.fcl -n 10
+```
