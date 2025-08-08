@@ -24,7 +24,10 @@ lar -c standard_detsim_lariat.fcl -s single_gen_xxxxxxxxxx_g4.root
 
 ##Visualizing Events
 
-To be implemented.
+### LArSoft Event Display
+```
+lar -c evd_lariat_5mm.fcl -s single_gen_xxxxxxxxxx_g4_xxxxxxxxxx_detsim.root
+```
 
 ## ArCS Detector Geometry
 
