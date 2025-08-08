@@ -13,6 +13,18 @@ Run with
 ```bash
 lar -c mc_gen_prodsingle_200to1000MeV_eMinus.fcl -n 10
 ```
+This will produce an output file called `single_gen.root`. Now you can run Geant4 on this file:
+```bash
+lar -c standard_g4_lariat.fcl -s single_gen.root
+```
+And finally, detector simulation:
+```bash
+lar -c standard_detsim_lariat.fcl -s single_gen_xxxxxxxxxx_g4.root
+```
+
+##Visualizing Events
+
+To be implemented.
 
 ## ArCS Detector Geometry
 
