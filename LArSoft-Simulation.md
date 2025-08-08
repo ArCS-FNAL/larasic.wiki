@@ -33,6 +33,30 @@ lar -c evd_lariat_5mm.fcl -s single_gen_xxxxxxxxxx_g4_xxxxxxxxxx_detsim.root
 
 To be implemented
 
+## Magnetic Field
+
+[To be tested]. To add a magnetic field in a certain volume, need to modify the geant4 fcl file.
+Create a new fcl called `g4_mag0.7_lariat.fcl`:
+```python
+#include "standard_g4_lariat.fcl"
+
+services.MagneticField: {
+    FieldDescriptions: [
+         {
+            ConstantField: [
+               0, # T
+               0.7,
+               0
+            ]
+            MagnetizedVolume: "volDetEnclosure"
+            UseField: 1
+         }
+    ]
+    service_type: "MagneticField"
+}
+```
+The above adds a constant 0.7 T field in the Y (vertical) direction in the `volDetEnclosure` volume.
+
 ## Cosmogenic Simulation
 
 To be implemented 
