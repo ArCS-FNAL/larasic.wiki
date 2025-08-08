@@ -22,7 +22,7 @@ And finally, detector simulation:
 lar -c standard_detsim_lariat.fcl -s single_gen_xxxxxxxxxx_g4.root
 ```
 
-##Visualizing Events
+## Visualizing Events
 
 ### LArSoft Event Display
 ```
