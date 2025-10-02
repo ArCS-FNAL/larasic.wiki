@@ -20,8 +20,8 @@ Some changes to the LArIAT electronics are needed to feed the cold cables throug
 ## Servers
 
 Gateways:
-ftbf-mc7-gw01
-ftbf-mc7-gw02
+- ftbf-mc7-gw01
+- ftbf-mc7-gw02
 
 To be verified...
 ```
