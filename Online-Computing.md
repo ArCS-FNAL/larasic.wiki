@@ -34,6 +34,11 @@ lariat-daq03 - not in system
 lariat-daq04 - down
 ```
 
+a3818 card
+
+<img width="569" height="78" alt="image" src="https://github.com/user-attachments/assets/1cbf7180-c9d8-4214-b587-c2ed0913907a" />
+
+
 ## Beamline Instrumentation
 
 Information here are taken from lariat [docdb 1155 ](https://lartpc-docdb.fnal.gov/cgi-bin/sso/ShowDocument?docid=1155).
