@@ -36,8 +36,8 @@ lariat-daq04 - down
 
 a3818 card
 
-<img width="569" height="78" alt="image" src="https://github.com/user-attachments/assets/1cbf7180-c9d8-4214-b587-c2ed0913907a" />
-
+[lariat@lariat-daq01 ~]$ lspci | grep 1015
+02:00.0 Memory controller: Xilinx Corporation Device 1015
 
 ## Beamline Instrumentation
 
