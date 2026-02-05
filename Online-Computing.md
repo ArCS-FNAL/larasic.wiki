@@ -20,25 +20,15 @@ Some changes to the LArIAT electronics are needed to feed the cold cables throug
 ## Servers
 
 <img width="735" height="428" alt="image" src="https://github.com/user-attachments/assets/f9837f5f-7714-45e2-bcd0-2d253a718d23" />
-Gateways:
-- ftbf-mc7-gw01
-- ftbf-mc7-gw02
 
-To be verified...
-```
-lariat-gateway01 is up
-lariat-gateway02 is down
-
-lariat-daq01 - up
-lariat-daq02 - not in system
-lariat-daq03 - not in system
-lariat-daq04 - down
-```
+<img width="798" height="451" alt="image" src="https://github.com/user-attachments/assets/ad655959-2fc0-4e03-ade7-41e93ffc35bc" />
 
 a3818 card
 
 [lariat@lariat-daq01 ~]$ lspci | grep 1015
 02:00.0 Memory controller: Xilinx Corporation Device 1015
+
+
 
 ## Beamline Instrumentation
 
