@@ -17,9 +17,13 @@ Some changes to the LArIAT electronics are needed to feed the cold cables throug
 - `WRD` crate: 5V linear power supply from D0, location: rack in the enclosure, close to cryostat
 - `D2S` crate: 5V linear power supply from D0, location: rack in the enclosure
 
-## Servers
+## ArCS Computing
+
+Access to DAQ Servers
 
 <img width="735" height="428" alt="image" src="https://github.com/user-attachments/assets/f9837f5f-7714-45e2-bcd0-2d253a718d23" />
+
+ArCS DAQ Servers
 
 <img width="798" height="451" alt="image" src="https://github.com/user-attachments/assets/ad655959-2fc0-4e03-ade7-41e93ffc35bc" />
 
