@@ -59,7 +59,7 @@ Libraries needed to be installed in the server before communicating with the CAE
 - [WaveDump](https://www.caen.it/products/caen-wavedump/), CAEN Digitizer readout application. 
 - [CAEN Upgrader](https://www.caen.it/products/caenupgrader/), which is a Firmware Upgrade Tool for Front-end Boards Bridges & VME Power Supply. 
 
-All CAEN libraries are installed in `arcs-daq01.fnal.gov` and everything is in `/home/nfs/arcs/srcs`. `arcs-daq02.fnal.gov` should be installed later, but not now since we might want to do SL7 to AL9 migration. 
+All CAEN libraries are installed in `arcs-daq01.fnal.gov` and everything is in `/home/nfs/arcs/srcs`. `arcs-daq02.fnal.gov` will install CAEN libraries later, but **not now** since we might want to do SL7 to AL9 migration. 
 
 Moreover, To check if CAEN library is implemented:
 - `ldconfig -p | grep CAEN`
