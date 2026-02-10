@@ -45,6 +45,20 @@ which artdaqDriver # Should now be coming from a Spack install directory
 # CAEN Library Installation on a New Server. 
 **Note:** This is still on-going test, which means not determined yet. Please do **not** exercise on these instructions now. 
 
-![alt](url)
+From Giulia, the software layer of CAEN libraries: 
+
+<img width="409" height="525" alt="image" src="https://github.com/user-attachments/assets/74c2398b-c6c3-4283-8b88-24794c89a157" />
+
+Libraries needed to be installed in the server before communicating with the CAEN V1740 board. All libraries are installed by: download package from CAEN website, scp to the server, and install as instructed in the website. 
+
+- [CANE A3818 driver](https://www.caen.it/products/a3818/).
+- [CAENVMELib Library](https://www.caen.it/products/caenvmelib-library/)
+- [CAEN Common Library](https://www.caen.it/products/caencomm-library/)
+- [CAEN Digitizer Library](https://www.caen.it/products/caendigitizer-library/)
+- [WaveDump](https://www.caen.it/products/caen-wavedump/), CAEN Digitizer readout application. 
+- [CAEN Upgrader](https://www.caen.it/products/caenupgrader/), which is a Firmware Upgrade Tool for Front-end Boards Bridges & VME Power Supply. 
+
+All CAEN libraries are installed in `arcs-daq01.fnal.gov` and everything is in `/home/nfs/arcs/srcs`. `arcs-daq02.fnal.gov` should be installed later, but not now since we might want to do SL7 to AL9 migration. 
+
 
 
