@@ -13,6 +13,7 @@ Notes on recent (November-December 2025) DAQ tests are here: [LArIAT DAQ Notes](
 **Current Status:** As of 2026/02/10, ArCS is doing the DAQ test:
 - Software: SPACK with AL9 machine.
 - Hardware: server + A3818 card + transceiver + VME Crate + CAEN V1740 board. 
+- We will explore the usage of ArtDAQDriver by: `artdaqDriver -c srcs/artdaq-demo/tools/fcl/driver_test1.fcl`
 
 # ArtDAQ setup with SPACK
 **Link:** 
