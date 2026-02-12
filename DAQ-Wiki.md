@@ -21,7 +21,7 @@ Notes on recent (November-December 2025) DAQ tests are here: [LArIAT DAQ Notes](
 - ArtDAQ-CAEN [Github](https://github.com/art-daq/artdaq-caen) repo. 
 
 ## Procedure: 
-- Currently, the DAQ environment is set up in `/data`. Please do **not** touch this area if you try to follow the instructions.
+- Currently, the DAQ environment is set up in `/data/artdaq-demo-spack`. Please do **not** touch this area if you try to follow the instructions.
 - To set up the **initial** DAQ environment with SPACK: one should run the [setup script](https://github.com/art-daq/artdaq-demo/blob/develop/tools/quick-spack-start.sh) which should call `quick-spack-start_v0.28.sh`. The most relevant lines for the setup script should be [these lines](https://github.com/art-daq/artdaq-demo/blob/a4af9428de48310c0d52349b49478417e87a1576/tools/quick-spack-start_v0.28.sh#L281-L289). 
 
 - Once the initial env is setup, The build is in its last stages. If one wants, one should be able to remove the `artdaq` packages and add `artdaq-caen` by:
