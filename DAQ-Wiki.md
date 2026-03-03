@@ -38,7 +38,8 @@ spack mpd select <artdaq-develop> # confirm if artdaq-develop is the one you wan
 spack mpd refresh --force # It should ask about installing caen libraries
 # Wait a while for build to complete...
 spack env activate artdaq-develop
-which artdaqDriver # Should now be coming from a Spack install directory
+spack mpd build -G Ninja --clean # clean build
+mb # install locally. 
 ```
 
 - Whenever you modify any code in the `srcs` folder, you only need to do `spack mpd refresh --force` or `space mod build`, both command are similar to UPS, which only build new additions. 
