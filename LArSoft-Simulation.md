@@ -12,15 +12,17 @@ ssh $USER@lariatgpvm01.fnal.gov
 ```
 where `$USER` is your Fermilab username.
 
-## GPVM Machines and LArSoft
-
-Instructions are on the [repo's README file](https://github.com/ArCS-FNAL/lariatsoft).
+## GPVM Machines
 
 When you log in, you will land in an area called `nashome`, from there you have two main other areas available:
 
 * `/exp/lariat/app/users/$USER/`: Here you should store your software (if this directory doesn’t exist, you can create it with `mkdir /exp/lariat/app/users/$USER`).
 * `/exp/lariat/data/users/$USER/`: Here you should store your files (if this directory doesn’t exist, you can create it with `mkdir /exp/lariat/data/users/$USER`). Remember that the `app` area has limited disk space, so please do not store any data file there, but only the code you need.
 
+
+## Installing LArSoft
+
+Instructions are on the [repo's README file](https://github.com/ArCS-FNAL/lariatsoft).
 
 
 ## Single Particle Production
