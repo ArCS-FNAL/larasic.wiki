@@ -1,6 +1,27 @@
 We are using the LArIAT simulation: https://github.com/ArCS-FNAL/lariatsoft.
 
-Instructions are on the repo's README file.
+## Kerberos and SSH
+
+In order to run this simulation, you need to log in to the lariat gpvm machines. To do this, you need a valid Kerberos authentication. Instructions to "kerberize" you Mac are [here](https://fermi.servicenowservices.com/kb_view.do?sysparm_article=KB0011294). You need to follow the "Client Configuration", "Authenticate to Kerberos", and "SSH Client Configuration". You only need to follow these instructions once, or every time you update your Mac OS.
+
+Authentication lasts for about 24h, every day you will need to run the `kinit` command (or via Mac's Keychain Access GUI) to renew your authentication.
+
+One you are authenticated, you can log in via
+```bash
+ssh $USER@lariatgpvm01.fnal.gov
+```
+where `$USER` is your Fermilab username.
+
+## GPVM Machines and LArSoft
+
+Instructions are on the [repo's README file](https://github.com/ArCS-FNAL/lariatsoft).
+
+When you log in, you will land in an area called `nashome`, from there you have two main other areas available:
+
+* `/exp/lariat/app/users/$USER/`: Here you should store your software (if this directory doesn’t exist, you can create it with `mkdir /exp/lariat/app/users/$USER`).
+* `/exp/lariat/data/users/$USER/`: Here you should store your files (if this directory doesn’t exist, you can create it with `mkdir /exp/lariat/data/users/$USER`). Remember that the `app` area has limited disk space, so please do not store any data file there, but only the code you need.
+
+
 
 ## Single Particle Production
 
