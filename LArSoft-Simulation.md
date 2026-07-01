@@ -27,21 +27,21 @@ Instructions are on the [repo's README file](https://github.com/ArCS-FNAL/lariat
 
 ## Single Particle Production
 
-FHiCL files are in https://github.com/ArCS-FNAL/lariatsoft/tree/develop/JobConfigurations/prodsingle/arcs.
+FHiCL files are in https://github.com/ArCS-FNAL/lariatsoft/tree/develop/ArCS/JobConfigurations/standard.
 
-`mc_gen_prodsingle_200to1000MeV_eMinus.fcl`: Produces single electrons with energy between 200 and 1000 MeV, starting at 5 cm from the start of TPC. 
+`prodsingle_100MeV_electrons_arcs.fcl`: Produces single electrons with 100 MeV momentum, starting at 5 cm from the start of TPC. 
 
 Run with 
 ```bash
-lar -c mc_gen_prodsingle_200to1000MeV_eMinus.fcl -n 10
+lar -c prodsingle_100MeV_electrons_arcs.fcl -n 10 -o single_electrons_100MeV.root
 ```
-This will produce an output file called `single_gen.root`. Now you can run Geant4 on this file:
+This will produce an output file called `single_electrons_100MeV.root`. Now you can run Geant4 (without Magnetic Field) on this file:
 ```bash
-lar -c standard_g4_lariat.fcl -s single_gen.root
+lar -c standard_g4_arcs.fcl -s single_electrons_100MeV.root -n -1
 ```
 And finally, detector simulation:
 ```bash
-lar -c standard_detsim_lariat.fcl -s single_gen_xxxxxxxxxx_g4.root
+lar -c standard_detsim_arcs.fcl -s single_gen_xxxxxxxxxx_g4.root -n -1
 ```
 
 ## Visualizing Events
@@ -51,6 +51,9 @@ lar -c standard_detsim_lariat.fcl -s single_gen_xxxxxxxxxx_g4.root
 lar -c evd_lariat_5mm.fcl -s single_gen_xxxxxxxxxx_g4_xxxxxxxxxx_detsim.root
 ```
 
+### Python-based Event Display
+Install the [repository](https://github.com/ArCS-FNAL/event-display) and follow instructions. 
+
 ## Magnetic Field
 
 To add a magnetic field in a certain volume, you need to use a geant4 fcl file that includes the field. modify the geant4 fcl file.
@@ -58,7 +61,7 @@ Fcl files are here: https://github.com/ArCS-FNAL/lariatsoft/tree/develop/JobConf
 
 For example, running
 ```bash
-lar -c g4_mag0.7_lariat.fcl -s single_gen.root
+lar -c standard_g4_mag0.7T_arcs.fcl -s single_gen.root
 ```
 will use a 0.7T magnetic field.
 
