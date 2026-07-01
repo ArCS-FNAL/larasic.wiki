@@ -39,9 +39,13 @@ This will produce an output file called `single_electrons_100MeV.root`. Now you 
 ```bash
 lar -c standard_g4_arcs.fcl -s single_electrons_100MeV.root -n -1
 ```
-And finally, detector simulation:
+Detector simulation:
 ```bash
-lar -c standard_detsim_arcs.fcl -s single_gen_xxxxxxxxxx_g4.root -n -1
+lar -c standard_detsim_arcs.fcl -s single_electrons_100MeV_*_g4.root -n -1
+```
+And finally, running the analyser module to grab human-readable information: 
+```bash
+lar -c run_analyzer_arcs.fcl -s single_electrons_100MeV_*_g4_*_detsim.root -n -1
 ```
 
 ## Visualizing Events
