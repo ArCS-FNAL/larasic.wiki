@@ -57,7 +57,7 @@ Install the [repository](https://github.com/ArCS-FNAL/event-display) and follow 
 ## Magnetic Field
 
 To add a magnetic field in a certain volume, you need to use a geant4 fcl file that includes the field. modify the geant4 fcl file.
-Fcl files are here: https://github.com/ArCS-FNAL/lariatsoft/tree/develop/JobConfigurations/standard.
+Fcl files are here: https://github.com/ArCS-FNAL/lariatsoft/tree/develop/ArCS/JobConfigurations/standard
 
 For example, running
 ```bash
